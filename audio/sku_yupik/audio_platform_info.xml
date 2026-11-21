@@ -162,8 +162,10 @@
 	<device name="SND_DEVICE_IN_CAPTURE_VI_FEEDBACK" acdb_id="102" />
 	<device name="SND_DEVICE_IN_HANDSET_MIC_AEC" acdb_id="4" />
 	<device name="SND_DEVICE_IN_HANDSET_MIC_AEC_NS" acdb_id="4" />
+	<device name="SND_DEVICE_IN_HANDSET_MIC_AEC_NN" acdb_id="315" />
 	<device name="SND_DEVICE_IN_HANDSET_MIC_AEC_NS_NN" acdb_id="315" />
 	<device name="SND_DEVICE_IN_HANDSET_MIC_NS" acdb_id="4" />
+	<device name="SND_DEVICE_IN_HANDSET_MIC_NS_NN" acdb_id="315" />
 	<device name="SND_DEVICE_IN_HANDSET_MIC_NN" acdb_id="315" />
 	<device name="SND_DEVICE_IN_HANDSET_MIC_TOP" acdb_id="88" />
 	<device name="SND_DEVICE_IN_HANDSET_MIC_NN_TOP" acdb_id="88" />
