@@ -32,7 +32,6 @@ mxl5007t.ko
 r820t.ko
 xc5000.ko
 pinctrl_lpi_dlkm.ko
-hid-aksys.ko
 swr_haptics_dlkm.ko
 swr_ctrl_dlkm.ko
 tuner-simple.ko
